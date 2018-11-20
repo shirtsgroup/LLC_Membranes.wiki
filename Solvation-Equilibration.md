@@ -7,6 +7,10 @@ In its simplest usage, you can run the script as follows: \
 
 This will create a system with 10 wt % water that is built with the monomer NAcarb11V with a ratio of pore water : tail water of 1.5. 
 
+The solvation process happens in two major steps: \
+(1) Adjust pore size until the appropriate amount of water is added by `gmx solvate` \
+(2) Add water molecules to tails one by one
+
 ### The water_content.db Database
 It is difficult to say exactly what pore radius is necessary in order to fit the desired number of water molecules. `solvation_equilibration.py` makes a guess at the pore radius and then converges on the pore radius which gives the correct number of water molecules inside the pore. It does this by updating an SQL database (LLC_membranes/setup/water_content.db) which contains columns for: monomer name, pore radius, number of stacked monomers, number of water molecules, angle of parallel displacement and distance between layers. In this way there exists a unique set of pore radii and associated number of water molecules for each different system configuration.
 
