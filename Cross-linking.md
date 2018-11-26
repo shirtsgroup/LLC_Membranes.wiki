@@ -8,5 +8,5 @@ At minimum, one can run the following command on a system built with NaGA3C11 mo
 `xlink.py -i initial.gro`
 
 I often use the following configuration:
-`xlink.py -c 1 -rad_percent 20 -rad_frac_term 0 -p 0.1`
+`xlink.py -i initial.gro -rad_percent 20 -rad_frac_term 0 -p 0.1` 
 
