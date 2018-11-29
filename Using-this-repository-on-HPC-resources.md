@@ -57,11 +57,11 @@ Clone this repository into the appropriate directory (_/projects/username/_ on S
 `git clone https://github.com/shirtsgroup/LLC_Membranes.git`
 
 Add the following lines to your _.bashrc_ (_.my.bashrc_ on Summit):
-* export PYTHONPATH="$PYTHONPATH:/projects/beco4952/LLC_Membranes"
-* export PATH=$PATH:/projects/beco4952/LLC_Membranes/analysis/
-* export PATH=$PATH:/projects/beco4952/LLC_Membranes/setup/
-* export PATH=$PATH:/projects/beco4952/LLC_Membranes/llclib/
-* export PATH=$PATH:/projects/beco4952/LLC_Membranes/
+* export PYTHONPATH="$PYTHONPATH:/projects/username/LLC_Membranes"
+* export PATH=$PATH:/projects/username/LLC_Membranes/analysis/
+* export PATH=$PATH:/projects/username/LLC_Membranes/setup/
+* export PATH=$PATH:/projects/username/LLC_Membranes/llclib/
+* export PATH=$PATH:/projects/username/LLC_Membranes/
 
 Then execute `exec bash`.
 
