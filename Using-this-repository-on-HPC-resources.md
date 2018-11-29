@@ -48,8 +48,27 @@ Check to see what versions of python are already available:
 
 **Bridges**: `module avail python` will list all available versions. Bridges has a lot of python modules and many (most) of them don't have numpy or are compiled wrong. Your best hope is to use `python/3.6.4_gcc5_np1.14.5`.
 
+***
+
 ## Setting up this repository
 
 Clone this repository into the appropriate directory (_/projects/username/_ on Summit, _/home/username/_ on Bridges):
 
-`git clone `
+`git clone https://github.com/shirtsgroup/LLC_Membranes.git`
+
+Add the following lines to your _.bashrc_ (_.my.bashrc_ on Summit):
+* export PYTHONPATH="$PYTHONPATH:/projects/beco4952/LLC_Membranes"
+* export PATH=$PATH:/projects/beco4952/LLC_Membranes/analysis/
+* export PATH=$PATH:/projects/beco4952/LLC_Membranes/setup/
+* export PATH=$PATH:/projects/beco4952/LLC_Membranes/llclib/
+* export PATH=$PATH:/projects/beco4952/LLC_Membranes/
+
+Then execute `exec bash`.
+
+***
+
+## Running GROMACS simulations
+
+Please refer [here](https://github.com/shirtsgroup/shirts-group-wiki/wiki/Installing-MPI-and-GPU-enabled-GROMACS) for instructions on installing GROMACS on HPC resources.
+
+Please see (COMING SOON) for more information on creating batch submission scripts. Or use one of the premade scripts located [here](https://github.com/shirtsgroup/LLC_Membranes/tree/master/supercomputing).
